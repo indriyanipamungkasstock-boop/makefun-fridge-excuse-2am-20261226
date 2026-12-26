@@ -7,6 +7,8 @@ when all the snacks are gone, to /output/entry.txt.
 The joke: the fridge didn't eat the snacks alone — it bribed the
 ice maker, the only other witness, with cubes to keep quiet.
 Guilt, cover-up, and a voice that is unmistakably the fridge's.
+The bribe is the funny part: the only witness is a machine that
+cannot talk, so the fridge pays it in the one currency it makes.
 """
 
 import os
